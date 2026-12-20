@@ -1,0 +1,17 @@
+{
+  "covered_weeks": 6,
+  "eligible": 52,
+  "mean_B1_minus_B3_g": 0.0,
+  "leave_one_week_out_g": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "margin_g": 0.01,
+  "consistently_material": false,
+  "disagreements_B1_B3": 0,
+  "b1_headroom_g": 0.001429049801888036
+}

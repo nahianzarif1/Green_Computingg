@@ -1,0 +1,34 @@
+[
+  {
+    "stream": "traceA",
+    "start": 3599.732,
+    "victims": 32768,
+    "cut": 178,
+    "writes": 1997,
+    "tail": 1819
+  },
+  {
+    "stream": "traceB",
+    "start": 3599.985,
+    "victims": 8192,
+    "cut": 1441,
+    "writes": 1548,
+    "tail": 107
+  },
+  {
+    "stream": "thinking",
+    "start": 3595.867,
+    "victims": 131072,
+    "cut": 0,
+    "writes": 0,
+    "tail": 0
+  },
+  {
+    "stream": "coder",
+    "start": 3599.4395,
+    "victims": 32768,
+    "cut": 1069,
+    "writes": 2511,
+    "tail": 1442
+  }
+]

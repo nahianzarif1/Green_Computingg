@@ -1,0 +1,22 @@
+week,provider,model,weekly_offers,scheduled,eligible,primary,nonzero_tail,support
+3,A,deepseek-v4-flash,0,108,0,0,0,slice absent
+3,B,glm-5.2,0,108,0,0,0,slice absent
+3,B,glm-5.1,4163,108,108,4,1,covered
+5,A,deepseek-v4-flash,0,108,0,0,0,slice absent
+5,B,glm-5.2,4992,108,108,4,2,covered
+5,B,glm-5.1,6414,108,108,4,2,covered
+7,A,deepseek-v4-flash,4,108,0,0,0,no calibration blocks
+7,B,glm-5.2,10488,108,108,4,1,covered
+7,B,glm-5.1,15422,108,108,4,2,covered
+9,A,deepseek-v4-flash,25754,108,108,4,1,covered
+9,B,glm-5.2,15324,108,108,4,1,covered
+9,B,glm-5.1,18689,108,108,4,2,covered
+11,A,deepseek-v4-flash,42109,108,81,3,2,partial coverage
+11,B,glm-5.2,14602,108,81,3,2,partial coverage
+11,B,glm-5.1,13863,108,81,3,2,partial coverage
+13,A,deepseek-v4-flash,98043,108,108,4,2,covered
+13,B,glm-5.2,16237,108,108,4,2,covered
+13,B,glm-5.1,3810,108,108,4,1,covered
+15,A,deepseek-v4-flash,107690,108,108,4,1,covered
+15,B,glm-5.2,6386,108,108,4,3,covered
+15,B,glm-5.1,0,108,0,0,0,slice absent
